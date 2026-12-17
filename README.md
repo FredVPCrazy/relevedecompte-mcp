@@ -84,6 +84,15 @@ All reference values are also published as open data (rebuilt automatically when
 
 ### Use Directly in Google Sheets
 
+Ready-to-use, zero-script **French Savings Dashboard** (auto-updated live rates, ceilings, 2026 tax rules, upcoming 2027 changes & charts):
+
+- **Make your own private copy:** https://docs.google.com/spreadsheets/d/1oyu15D_XTZ07DBlQecE5qAHWx6yupd9aqPr42AhQpeg/copy
+- **Read-only preview:** https://docs.google.com/spreadsheets/d/1oyu15D_XTZ07DBlQecE5qAHWx6yupd9aqPr42AhQpeg/edit?usp=sharing
+
+*(After making a copy, click **Allow access / Autoriser l’accès** once on the yellow banner so `IMPORTDATA` loads the live CSV feeds.)*
+
+Or pull the official values directly into any spreadsheet:
+
 ```excel
 =IMPORTDATA("https://relevedecompte.fr/taux-et-plafonds-valeurs.csv")
 ```
